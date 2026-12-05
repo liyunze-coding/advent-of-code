@@ -58,7 +58,7 @@ public class CPHInline
             }
         }
 
-        CPH.SendMessage($"Total count: {res / 2}");
+        CPH.SendMessage($"Day 3 part 2: {res / 2}");
         return true;
     }
 }

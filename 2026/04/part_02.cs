@@ -165,7 +165,7 @@ public class CPHInline
         // find the p value that satisfies
         int p = FindP(d, trimmed.Length);
 
-        CPH.SendMessage($"answer: {p}");
+        CPH.SendMessage($"Day 4 part 2: {p}");
         return true;
     }
 }

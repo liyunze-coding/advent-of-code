@@ -236,7 +236,6 @@ public class CPHInline
                         int n = PushButton(num, button);
                         // CPH.LogInfo($"{num} + {button} -> {n}");
                         newBreadth.Add(n);
-                    // CPH.LogInfo("executed that just fine");
                     }
                 }
 
@@ -261,7 +260,7 @@ public class CPHInline
             res += k;
         }
 
-        CPH.SendMessage($"result: {res}");
+        CPH.SendMessage($"Day 5 part 1: {res}");
         return true;
     }
 }

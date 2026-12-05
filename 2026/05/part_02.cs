@@ -279,7 +279,7 @@ public class CPHInline
             res += k;
         }
 
-        CPH.SendMessage($"result: {res}");
+        CPH.SendMessage($"Day 5 part 2: {res}");
         return true;
     }
 }

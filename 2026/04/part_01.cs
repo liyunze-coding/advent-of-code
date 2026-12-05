@@ -163,7 +163,7 @@ public class CPHInline
             pSum += p;
         }
 
-        CPH.SendMessage($"answer: {pSum}");
+        CPH.SendMessage($"Day 4 part 1: {pSum}");
         return true;
     }
 }

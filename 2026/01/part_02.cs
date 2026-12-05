@@ -68,7 +68,7 @@ public class CPHInline
             }
         }
 
-        CPH.SendMessage($"{first_pos} x {second_pos} x {third_pos} = {first_pos * second_pos * third_pos}");
+        CPH.SendMessage($"Day 1 part 2: {first_pos} x {second_pos} x {third_pos} = {first_pos * second_pos * third_pos}");
         return true;
     }
 }

@@ -73,7 +73,7 @@ public class CPHInline
             current = c;
         }
 
-        CPH.SendMessage($"Total steps: {steps}");
+        CPH.SendMessage($"Day 2 part 2: {steps}");
         return true;
     }
 }
