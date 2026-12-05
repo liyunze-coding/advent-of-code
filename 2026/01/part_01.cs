@@ -7,7 +7,7 @@ public class CPHInline
 {
     public bool Execute()
     {
-        string filePath = @"C:\Users\ryanl\Desktop\programming_desktop\advent_of_code\2026\01\input.txt";
+        string filePath = @"\advent_of_code\2026\01\input.txt";
         // Create the file if it does not exist.
         if (!File.Exists(filePath))
         {
